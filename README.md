@@ -24,52 +24,13 @@ I'm **Kevin** (also known as **Owly**), a **Cybersecurity Specialist** based in 
 I help organizations identify real-world risks, strengthen their security posture, and integrate practical security into day-to-day operations. My background blends an **attacker mindset** with hands-on **IT operations experience**, allowing me to bridge the gap between security theory and real-world implementation.
 
 - 🛡️ **Core Focus:** Defensive & Offensive Security, Vulnerability Management, Microsoft Security Ecosystem, Cloud Security & Security Maturity
-- 🔬 **Currently Building:** [**Threatmap**](https://github.com/KevinDeVijlder/Threatmap) — a real-time 2D global cyber threat & OSINT visualizer for SOC displays
+- 🔬 **Currently Building:** [**Threatmap**](https://github.com/KevinDeVijlder/Threatmap), a real-time 2D global cyber threat & OSINT visualizer for SOC displays
 - 🎯 **Continuous Learning:** Actively sharpening offensive & defensive skills on **TryHackMe** and **Hack The Box** (currently pursuing **SAL1**)
 - ✍️ **Knowledge Sharing:** Publishing technical write-ups, CTF walkthroughs, and certification guides on [**Medium**](https://medium.com/@kevin.de.vijlder)
-- ⚡ **Motto:** *"Making cyberspace safer, one byte at a time — always learning, always breaking things (ethically)."*
+- ⚡ **Motto:** *"Making cyberspace safer, one byte at a time - always learning, always breaking things (ethically)."*
 
 ---
 
-### 🛠️ Security & Tech Arsenal
-
-**Security Domains**  
-![Penetration Testing](https://img.shields.io/badge/Penetration_Testing-121722?style=flat-square&logo=kalilinux&logoColor=006FFF)
-![Defensive Security](https://img.shields.io/badge/Defensive_Security_%26_SOC-121722?style=flat-square&logo=shield&logoColor=006FFF)
-![Vulnerability Management](https://img.shields.io/badge/Vulnerability_Management-121722?style=flat-square&logo=securityscorecard&logoColor=006FFF)
-![Application Security](https://img.shields.io/badge/Application_Security_(OWASP)-121722?style=flat-square&logo=owasp&logoColor=006FFF)
-![AI/ML Security](https://img.shields.io/badge/AI_%2F_LLM_Pentesting-121722?style=flat-square&logo=openai&logoColor=006FFF)
-![OSINT & Threat Intel](https://img.shields.io/badge/OSINT_%26_Threat_Intel-121722?style=flat-square&logo=radar&logoColor=006FFF)
-
-**Cloud, Identity & Security Tooling**  
-![Microsoft Security](https://img.shields.io/badge/Microsoft_Defender_%26_Sentinel-121722?style=flat-square&logo=microsoft&logoColor=006FFF)
-![Microsoft Entra ID](https://img.shields.io/badge/Microsoft_Entra_ID-121722?style=flat-square&logo=microsoftazure&logoColor=006FFF)
-![Active Directory](https://img.shields.io/badge/Active_Directory-121722?style=flat-square&logo=windows&logoColor=006FFF)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-121722?style=flat-square&logo=burpsuite&logoColor=006FFF)
-![Wireshark](https://img.shields.io/badge/Wireshark-121722?style=flat-square&logo=wireshark&logoColor=006FFF)
-![Linux](https://img.shields.io/badge/Linux-121722?style=flat-square&logo=linux&logoColor=006FFF)
-
-**Languages & Development**  
-![Python](https://img.shields.io/badge/Python-121722?style=flat-square&logo=python&logoColor=006FFF)
-![FastAPI](https://img.shields.io/badge/FastAPI-121722?style=flat-square&logo=fastapi&logoColor=006FFF)
-![JavaScript](https://img.shields.io/badge/JavaScript-121722?style=flat-square&logo=javascript&logoColor=006FFF)
-![D3.js](https://img.shields.io/badge/D3.js_%26_Canvas-121722?style=flat-square&logo=d3dotjs&logoColor=006FFF)
-![HTML5](https://img.shields.io/badge/HTML5_%26_CSS3-121722?style=flat-square&logo=html5&logoColor=006FFF)
-![PowerShell](https://img.shields.io/badge/PowerShell_%26_Bash-121722?style=flat-square&logo=powershell&logoColor=006FFF)
-![Git](https://img.shields.io/badge/Git-121722?style=flat-square&logo=git&logoColor=006FFF)
-
----
-
-### 🚀 Featured Projects & Research
-
-| Project | Description | Tech & Focus |
-| :--- | :--- | :--- |
-| 🎯 [**Threatmap**](https://github.com/KevinDeVijlder/Threatmap) | Real-time, hardware-accelerated 2D global cyber threat visualizer for SOC displays. Ingests live OSINT feeds (**abuse.ch Feodo Tracker** & **ThreatFox**), geolocates active Botnet C2 servers, provides triage pivots (VirusTotal, Shodan, AbuseIPDB, MITRE), and supports one-click IOC export. | `Python` `FastAPI` `WebSockets` `D3.js` `HTML5 Canvas` `OSINT` |
-| 🗂️ [**MediaLedger**](https://github.com/KevinDeVijlder/MediaLedger) | Clean personal cataloging and collection management web application built to organize, search, and track physical and digital media libraries. | `JavaScript` `HTML5` `CSS3` |
-| ✍️ [**Security Write-Ups & Blog**](https://medium.com/@kevin.de.vijlder) | Technical cybersecurity articles, certification reviews (`eWPT`, `eCPPT`, `CAP`, `C-AI/MLPen`), and hands-on penetration testing walkthroughs for TryHackMe & CTF challenges. | `Penetration Testing` `TryHackMe` `AppSec` `Medium` |
-| 🌐 [**kdvsecurity.be**](https://github.com/KevinDeVijlder/KevinDeVijlder.github.io) | Personal cybersecurity portfolio featuring an interactive certification spotlight dock, project showcase, and PGP key distribution. | `HTML5` `CSS3` `JavaScript` |
-
----
 
 ### 🏅 Certifications
 
