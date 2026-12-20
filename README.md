@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://kdvsecurity.be">
-  <img src="./assets/banner.svg" width="100%" alt="Kevin 'Owly' De Vijlder — Cybersecurity Specialist" />
+  <img src="./assets/banner2.jpeg" width="100%" alt="Kevin 'Owly' De Vijlder — Cybersecurity Specialist" />
 </a>
 
 <br />
